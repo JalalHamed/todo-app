@@ -1,0 +1,15 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit",
+    "source.fixAll": "explicit"
+  },
+  "cSpell.words": [
+    "chevaght",
+    "jalalhamed",
+    "KAVENEGAR",
+    "mydb",
+    "OTPAPI",
+    "rooznameh",
+    "لاگین"
+  ]
+}
